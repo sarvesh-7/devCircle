@@ -1,0 +1,19 @@
+{
+  "name": "devcircle",
+  "version": "1.0.0",
+  "description": "app to meet and connect with developers",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [
+    "Nodejs",
+    "backend"
+  ],
+  "author": "Sarvesh Gawade",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
